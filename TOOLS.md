@@ -67,7 +67,7 @@ To verify on [lovable.dev/pricing](https://lovable.dev/pricing): whether Pro cre
 
 For non-devs the take-home is the `lovable.app` link plus their own free Lovable account. GitHub/Vercel only for the adventurous. Apps using Lovable Cloud (database/login) stay dependent on Lovable.
 
-Hosting elsewhere (GitHub Pages, Cloudflare Workers, own laptop) plus a DNS/deploy runbook: [skills/lovable-handover](skills/lovable-handover/SKILL.md).
+Hosting elsewhere (GitHub Pages, Cloudflare Workers, own laptop) plus a DNS/deploy runbook: [lovable-handover](.claude/skills/lovable-handover/SKILL.md).
 
 Sources: [eesel.ai](https://eesel.ai/blog/lovable-pricing), [costbench](https://costbench.com/software/ai-coding-assistants/lovable/free-plan/), [banani](https://www.banani.co/blog/lovable-pricing-and-credits), [Vercel docs](https://vercel.com/docs/integrations/lovable), [vibefactory](https://vibefactory.ai/export-lovable-project), [RapidDev](https://www.rapidevelopers.com/md/lovable-issues/exporting-lovable-projects-for-manual-deployment).
 
