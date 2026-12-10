@@ -7,7 +7,7 @@ siteUrl: https://dev.itenium.be/VibeCodingWorkshop/
 layout: cover
 ---
 
-<span class="kicker">Bibliotheek Erpe-Mere · 1 december</span>
+<span class="kicker">Bibliotheek Haaltert · 1 december</span>
 
 # Vibe coding
 
@@ -16,7 +16,7 @@ Jij beschrijft, de AI bouwt.
 <Stamp v-click>zelf gemaakt</Stamp>
 
 <div style="position: absolute; bottom: 1.5rem; left: 3.5rem; padding: .5rem 1.25rem; font-size: 1.8rem; background: var(--z-paper); border: 4px solid var(--z-ink); border-radius: 1rem; box-shadow: var(--z-shadow)">
-📶 <strong>Wi-Free Erpe-Mere</strong> · <strong style="font-family: monospace">WelkominErpe-Mere</strong>
+📶 <strong>Haaltert publiek</strong> · <strong style="font-family: monospace">Haaltertwenstueenfijn2023!</strong>
 </div>
 
 ---
